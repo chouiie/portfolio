@@ -1,5 +1,12 @@
 [
   {
+    "title": "Your Climate, Your Future: Not All Climate Change is Equal",
+    "year": "2026",
+    "image": "images/projects/season-change.svg",
+    "description": "React · Vite · CMIP6. An explorable globe showing how summer and winter shift anywhere on Earth through 2100 under three emissions scenarios (SSP1-2.6, SSP2-4.5, SSP5-8.5). Search a city or click the globe to see your season across your own lifetime, with linked year, season-length, and season-ribbon views. Team project with Yuxuan Zhu, Ricardo Campos Murillo, and Andy Li.",
+    "url": "https://github.com/chouiie/season_change"
+  },
+  {
     "title": "Bikewatching",
     "year": "2026",
     "image": "images/projects/bikewatching.svg",
